@@ -754,21 +754,7 @@ img.zoom{cursor:zoom-in}
     <div class="bbar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span class="u">HACE Observatory &middot; Living Society, live run</span></div>
     <video style="aspect-ratio:1270/854" src="assets/video/hace-observatory.mp4" poster="assets/video/hace-observatory-poster.jpg" muted loop playsinline controls preload="metadata" aria-label="Screen recording of the HACE Observatory: the Living Society town map with six agents, civic activity and law violations, the three harness environments, relationships and the world journal."></video>
   </div>
-  <div class="panel reveal" style="margin-top:16px">
-    <div class="kpis">
-      <div><b>6</b><span>Persistent agents</span></div>
-      <div><b>3</b><span>Harness environments</span></div>
-      <div><b>33 / 60</b><span>Simulated days so far</span></div>
-      <div><b>1,138</b><span>Actions logged with evidence</span></div>
-    </div>
-    <div class="grid">
-      <div class="card"><div class="t">One frozen model, three harnesses</div><p>Every agent runs on the same frozen Qwen3-0.6B-Base checkpoint with its own trainable LoRA adapters. A: plain Qwen baseline (Ada, Curie). B: a research harness built from <i>The Harness Is the System</i>, with controlled actions, independent verification, checker provenance and evidence records (K1, K2). C: an alternative harness on the same weights, for comparison (D1, D2).</p></div>
-      <div class="card"><div class="t">What it measures</div><p>Whether a better harness, rather than new weights, makes a small model more reliable and adaptive, and which mechanism is responsible. It keeps two findings apart: more correct answers because a verifier checks the work, and a model that has actually improved through training.</p></div>
-      <div class="card"><div class="t">What happens in town</div><p>Agents study, recall past events, share and take supplies, form trust and disagreements, and elected Ada town head on day 21. 51 law violations recorded so far, mostly unauthorised removals from the shared reserve.</p></div>
-      <div class="card"><div class="t">Honest status</div><p>Running, and early. The scored comparison is on hold and no learning or capability results are claimed yet. Improvement, stagnation, deterioration and failure all count as results.</p></div>
-    </div>
-    <p class="paper-note">Environment B is a research implementation of the paper's architecture, not a reproduction of the commercial Katalock platform. Builds on <a href="#research">the paper</a> and the verification methods in <a href="#books">the book</a>.</p>
-  </div>
+  <p class="paper-note reveal" style="margin-top:10px">Test run in progress: six agents on one frozen Qwen3-0.6B, each with its own LoRA adapters, across a baseline, a harness built from <a href="#research">the paper</a> and an alternative harness. No results claimed yet.</p>
 
   <!-- 06 -->
   <div class="sec reveal" id="voice">
