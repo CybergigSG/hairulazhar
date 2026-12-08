@@ -744,9 +744,35 @@ img.zoom{cursor:zoom-in}
     </div>
   </div>
 
+  <!-- hace -->
+  <div class="sec reveal" id="hace">
+    <div class="sechead"><span class="secno">07</span><span class="sectitle">HACE Lab: testing the harness thesis in a living society of agents</span></div>
+    <div class="underline"></div>
+    <p class="secintro"><b>HACE</b> (Human&ndash;Artificial Co-Evolution) is my independent AI research initiative in Singapore. It asks whether AI agents can become more capable, adaptive and persistent through experience, memory, feedback and the environment around them, instead of a bigger model. Agents live in a simulated town and school over many days: they pursue goals, study, take exams, talk, cooperate, disagree, vote and break rules, and every action is logged with evidence. <i>Build the environment. Observe the behaviour. Verify the evidence. Allow the results to challenge the theory.</i></p>
+  </div>
+  <div class="browser reveal brag" style="margin-top:16px">
+    <div class="bbar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span class="u">HACE Observatory &middot; Living Society, live run</span></div>
+    <video style="aspect-ratio:1270/854" src="assets/video/hace-observatory.mp4" poster="assets/video/hace-observatory-poster.jpg" muted loop playsinline controls preload="metadata" aria-label="Screen recording of the HACE Observatory: the Living Society town map with six agents, civic activity and law violations, the three harness environments, relationships and the world journal."></video>
+  </div>
+  <div class="panel reveal" style="margin-top:16px">
+    <div class="kpis">
+      <div><b>6</b><span>Persistent agents</span></div>
+      <div><b>3</b><span>Harness environments</span></div>
+      <div><b>33 / 60</b><span>Simulated days so far</span></div>
+      <div><b>1,138</b><span>Actions logged with evidence</span></div>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="t">One frozen model, three harnesses</div><p>Every agent runs on the same frozen Qwen3-0.6B-Base checkpoint with its own trainable LoRA adapters. A: plain Qwen baseline (Ada, Curie). B: a research harness built from <i>The Harness Is the System</i>, with controlled actions, independent verification, checker provenance and evidence records (K1, K2). C: an alternative harness on the same weights, for comparison (D1, D2).</p></div>
+      <div class="card"><div class="t">What it measures</div><p>Whether a better harness, rather than new weights, makes a small model more reliable and adaptive, and which mechanism is responsible. It keeps two findings apart: more correct answers because a verifier checks the work, and a model that has actually improved through training.</p></div>
+      <div class="card"><div class="t">What happens in town</div><p>Agents study, recall past events, share and take supplies, form trust and disagreements, and elected Ada town head on day 21. 51 law violations recorded so far, mostly unauthorised removals from the shared reserve.</p></div>
+      <div class="card"><div class="t">Honest status</div><p>Running, and early. The scored comparison is on hold and no learning or capability results are claimed yet. Improvement, stagnation, deterioration and failure all count as results.</p></div>
+    </div>
+    <p class="paper-note">Environment B is a research implementation of the paper's architecture, not a reproduction of the commercial Katalock platform. Builds on <a href="#research">the paper</a> and the verification methods in <a href="#books">the book</a>.</p>
+  </div>
+
   <!-- 06 -->
   <div class="sec reveal" id="voice">
-    <div class="sechead"><span class="secno">07</span><span class="sectitle">Katalock Live and voice agents: talk to it, or let it answer your phone</span></div>
+    <div class="sechead"><span class="secno">08</span><span class="sectitle">Katalock Live and voice agents: talk to it, or let it answer your phone</span></div>
     <div class="underline"></div>
     <p class="secintro">Two ways to use Katalock out loud. <b>Katalock Live</b> is a spoken conversation with the workspace itself. <b>Voice agents</b> are AI receptionists that answer a business's own phone number and WhatsApp, book appointments and hand over to a human.</p>
   </div>
@@ -808,7 +834,7 @@ img.zoom{cursor:zoom-in}
 
   <!-- chrome -->
   <div class="sec reveal" id="chrome">
-    <div class="sechead"><span class="secno">08</span><span class="sectitle">Katalock for Chrome: it works in your own tabs while you watch</span></div>
+    <div class="sechead"><span class="secno">09</span><span class="sectitle">Katalock for Chrome: it works in your own tabs while you watch</span></div>
     <div class="underline"></div>
     <p class="secintro">A Chrome extension that brings Katalock into the tabs you share. It reads the page, moves a visible cursor, clicks and types while you watch, checks its work with a second model, and asks before anything is sent, booked or paid. Move your mouse and it stops at once.</p>
   </div>
@@ -827,7 +853,7 @@ img.zoom{cursor:zoom-in}
 
   <!-- 04 -->
   <div class="sec reveal" id="built">
-    <div class="sechead"><span class="secno">09</span><span class="sectitle">Built with KatalockAi: real output for real clients</span></div>
+    <div class="sechead"><span class="secno">10</span><span class="sectitle">Built with KatalockAi: real output for real clients</span></div>
     <div class="underline"></div>
     <p class="secintro">The workspace is judged by what it ships. Below is <b>unedited output</b>: an AI-generated interior-staging video, and two production websites live on their own domains today.</p>
   </div>
@@ -881,7 +907,7 @@ img.zoom{cursor:zoom-in}
 
   <!-- 05 -->
   <div class="sec reveal" id="academy">
-    <div class="sechead"><span class="secno">10</span><span class="sectitle">KatalockAi Academy: the curriculum I designed</span></div>
+    <div class="sechead"><span class="secno">11</span><span class="sectitle">KatalockAi Academy: the curriculum I designed</span></div>
     <div class="underline"></div>
   </div>
   <div class="acad reveal" style="margin-top:16px">
@@ -994,7 +1020,7 @@ img.zoom{cursor:zoom-in}
 
   <!-- 07 -->
   <div class="sec reveal" id="books">
-    <div class="sechead"><span class="secno">11</span><span class="sectitle">Books: Artificial Intelligence, End to End</span></div>
+    <div class="sechead"><span class="secno">12</span><span class="sectitle">Books: Artificial Intelligence, End to End</span></div>
     <div class="underline"></div>
     <p class="secintro">This book teaches artificial intelligence the way a builder learns it: from the mathematics up to a system that runs, and that checks its own work before it answers. For builders, for students, for anyone who wants to understand AI properly, not just use it. You do not need a degree. You need school mathematics and a willingness to work. Two volumes, 45 chapters, 30 figures. Free to read here; Volumes 1 and 2 are on Amazon Kindle.</p>
   </div>
@@ -1052,7 +1078,7 @@ img.zoom{cursor:zoom-in}
   </div>
 
   <div class="sec reveal" id="edu">
-    <div class="sechead"><span class="secno">12</span><span class="sectitle">Katalock for Education: IBTISAM teaches, students do the thinking</span></div>
+    <div class="sechead"><span class="secno">13</span><span class="sectitle">Katalock for Education: IBTISAM teaches, students do the thinking</span></div>
     <div class="underline"></div>
     <p class="secintro">AI can do homework in seconds. That's the problem: students paste the question, copy the answer and learn nothing, and teachers can't tell who really understands. So I built <b>IBTISAM</b>, an AI tutor for schools that explains, draws, quizzes and coaches, and never does the homework for them. Teachers see how well every student understands each topic.</p>
   </div>
@@ -1094,7 +1120,7 @@ img.zoom{cursor:zoom-in}
 
   <!-- aishah -->
   <div class="sec reveal" id="aishah">
-    <div class="sechead"><span class="secno">13</span><span class="sectitle">A.i.Shah: a voice-first personal assistant, made for Dubai</span></div>
+    <div class="sechead"><span class="secno">14</span><span class="sectitle">A.i.Shah: a voice-first personal assistant, made for Dubai</span></div>
     <div class="underline"></div>
     <p class="secintro"><b>A.i.Shah</b> is my entry for the Create AI Agents Championship by Dubai Chamber Digital 2026, in the Best Personal AI Agent category. You talk to it, and it does the work: email, calendar, bookings, WhatsApp, even your phone calls. It asks before anything is sent, paid or published. I built it under Katalock AI.</p>
   </div>
@@ -1123,7 +1149,7 @@ img.zoom{cursor:zoom-in}
 
   <!-- 08 -->
   <div class="sec reveal" id="aim">
-    <div class="sechead"><span class="secno">14</span><span class="sectitle">AIM OS: a governed operating system for agents</span></div>
+    <div class="sechead"><span class="secno">15</span><span class="sectitle">AIM OS: a governed operating system for agents</span></div>
     <div class="underline"></div>
   </div>
   <div class="panel reveal" style="margin-top:16px">
@@ -1142,7 +1168,7 @@ img.zoom{cursor:zoom-in}
 
   <!-- 07 -->
   <div class="sec reveal" id="experience">
-    <div class="sechead"><span class="secno">15</span><span class="sectitle">Experience: operations first, then AI</span></div>
+    <div class="sechead"><span class="secno">16</span><span class="sectitle">Experience: operations first, then AI</span></div>
     <div class="underline"></div>
   </div>
   <div class="bridge reveal">Forward-deployed work is half engineering, half operations. I spent ten years accountable for budgets, SLAs and on-site delivery before writing agents, so I build AI the way operators need it: verified, gated, and recoverable.</div>
@@ -1165,7 +1191,7 @@ img.zoom{cursor:zoom-in}
 
   <!-- 08 -->
   <div class="sec reveal">
-    <div class="sechead"><span class="secno">16</span><span class="sectitle">Stack &amp; credentials</span></div>
+    <div class="sechead"><span class="secno">17</span><span class="sectitle">Stack &amp; credentials</span></div>
     <div class="underline"></div>
   </div>
   <div class="two reveal" style="margin-top:16px">
