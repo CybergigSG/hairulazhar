@@ -128,3 +128,27 @@ h3.sub{font-size:8.6pt;color:var(--orange-dk);margin:4px 0 1px;text-transform:up
 @media screen and (max-width:820px){.hl6{grid-template-columns:1fr}}
 .skills .chips,.note,p.lead{break-inside:avoid}
 .skills .lab{break-after:avoid}
+
+/* v3.1: profile areas, skill levels, evidence */
+.prof4{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:7px}
+.prof4 .pa{border:1px solid var(--line);border-left:3px solid var(--orange);border-radius:5px;padding:5px 10px;background:#fbfcfe;break-inside:avoid}
+.prof4 .pa.res{border-left-color:#8a63d2}.prof4 .pa.acad{border-left-color:#1f9d74}.prof4 .pa.com{border-left-color:var(--navy)}
+.prof4 .pl{font-size:7.6pt;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-dk);margin-bottom:1px}
+.prof4 .pa.res .pl{color:#5b3ea6}.prof4 .pa.acad .pl{color:#146c4e}.prof4 .pa.com .pl{color:var(--navy)}
+.prof4 p{margin:0 0 3px;font-size:8.6pt;line-height:1.36}.prof4 p:last-child{margin:0}.prof4 b{color:var(--navy)}
+.legend{font-size:7.8pt;color:var(--muted);margin:0 0 2px}
+.legend .k{font-weight:700;color:var(--navy)}
+.lv{display:inline-block;font-size:7.4pt;font-weight:600;border-radius:999px;padding:0 7px;border:1px solid #dfe3ec;background:#f1f3f8;color:var(--navy2)}
+.lv.x,.chips span.x,.chips.allx span{background:#faf8fe;border:1px dashed #a993dc;color:#5b3ea6}
+.lv.t,.chips span.t,.chips.allt span{background:#fff;border:1px dotted #b9c0cf;color:#5d6678;font-style:italic;font-weight:500}
+.bigstat a.ev{font-size:8pt;font-weight:700;color:var(--orange-dk);border:1px solid #ffd2a8;background:var(--orange-soft);border-radius:4px;padding:1px 7px;margin-left:8px;vertical-align:2px}
+a.ev2{color:var(--orange-dk);font-weight:600}
+.proj .stack a{text-decoration:underline;text-decoration-color:#ffd2a8}
+table.evid{width:100%;border-collapse:collapse;font-size:8pt;line-height:1.33}
+table.evid th{text-align:left;background:var(--navy);color:#fff;font-weight:700;padding:3px 7px;font-size:7.8pt;letter-spacing:.03em}
+table.evid td{padding:3px 7px;border-bottom:1px solid var(--line);vertical-align:top}
+table.evid tr:nth-child(even) td{background:#fbfcfe}
+table.evid td:first-child{width:30%}table.evid td:nth-child(2){width:35%;color:var(--muted)}
+table.evid b{color:var(--navy)}table.evid a{color:var(--orange-dk);font-weight:600}
+table.evid tr{break-inside:avoid}
+@media screen and (max-width:820px){.prof4{grid-template-columns:1fr}table.evid td:first-child,table.evid td:nth-child(2){width:auto}}
